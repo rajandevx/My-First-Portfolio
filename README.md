@@ -44,10 +44,15 @@ GitHub| Source code hosting
 📂 Project Structure
 
 My-First-Portfolio/
+
 │
+
 ├── index.html
+
 ├── style.css
+
 ├── script.js
+
 │
 ├── assets/
 │   ├── images/
