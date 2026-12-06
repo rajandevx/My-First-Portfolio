@@ -1,4 +1,4 @@
-<h4>🚀 My First Portfolio Website </h4>
+<h2>🚀 My First Portfolio Website </h2>
 
 <div align="center">👨‍💻 Rajanpreet Singh
 
@@ -41,27 +41,9 @@ JavaScript| Interactive functionality
 Git| Version control
 GitHub| Source code hosting
 
-📂 Project Structure
-
-My-First-Portfolio/
-
-│
-
-├── index.html
-
-├── style.css
-
-├── script.js
-
-│
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-└── README.md
-
 The structure may vary depending on the actual implementation.
 
+---
 🎯 Learning Objectives
 
 Through this project, I explored:
